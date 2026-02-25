@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev | DevCrystalDream</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #0d0d0d;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(90deg, #1f1f1f, #333);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #00ffcc;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #00ffcc;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            color: #ffffff;
+            font-size: 1.2rem;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px;
+            background: #111;
+            border-bottom: 2px solid #00ffcc;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00ffcc;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: #00ffcc;
+            margin-bottom: 20px;
+            font-size: 2rem;
+            border-bottom: 2px solid #00ffcc;
+            display: inline-block;
+        }
+
+        .about, .skills, .projects, .contact {
+            margin-bottom: 50px;
+        }
+
+        .about p, .skills p, .projects p, .contact p {
+            font-size: 1.1rem;
+            line-height: 1.6rem;
+        }
+
+        .projects img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #111;
+            color: #777;
+            text-align: center;
+            padding: 20px;
+            border-top: 2px solid #00ffcc;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 10px;
+            background: #00ffcc;
+            color: #0d0d0d;
+            font-weight: bold;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ffffff;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+            nav {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dev</h1>
+        <p>Creative Video Editor & AI Enthusiast</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>Hello! I am Dev, a passionate Video Editor and AI Enthusiast. I love creating engaging content and exploring innovative AI tools to enhance my creativity. Welcome to my portfolio — DevCrystalDream!</p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <p>🎬 Video Editing (Premiere Pro, CapCut, After Effects)<br>
+           🤖 AI Tools (ChatGPT, MidJourney, DALL·E)<br>
+           💻 HTML, CSS, Basic Web Development<br>
+           🎨 Graphic Designing & Typography</p>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <p>Here are some of my works:</p>
+        <img src="project1.jpg" alt="Project 1">
+        <img src="project2.jpg" alt="Project 2">
+        <img src="project3.jpg" alt="Project 3">
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:dev@gmail.com" style="color:#00ffcc;">dev@gmail.com</a></p>
+        <p>Instagram: <a href="https://instagram.com/yourusername" style="color:#00ffcc;">@yourusername</a></p>
+        <a href="mailto:dev@gmail.com" class="btn">Send Email</a>
+    </section>
+
+    <footer>
+        &copy; 2026 Dev | DevCrystalDream. All rights reserved.
+    </footer>
+
+</body>
+</html>
